@@ -56,8 +56,9 @@ export default function SponsorDonate() {
         - At Competitions: your company will be thanked during competition alliance selections - internationally televised. <br />
         - Large logo on the robot <br />
         - Large logo on team apparel <br />
-        - Large name and logo on banner (displayed at outreach events & tournaments) <br />- Website (picture & link to sponsor’s website on our
-        webpage)
+        - Large name and logo on banner (displayed at outreach events & tournaments) <br />
+        - Website (picture & link to sponsor’s website on our webpage) <br />
+        - Sponsorship post on our social media
       </Text>
 
       <Text
@@ -75,7 +76,9 @@ export default function SponsorDonate() {
       <Text ta={isMobile ? "left" : "center"} w="80%" fz="h2">
         - Logo on team apparel <br />
         - Logo name on the robot <br />
-        - Large logo on banner (displayed at outreach events & tournaments) <br />- Website (picture & link to sponsor’s website on our webpage)
+        - Large logo on banner (displayed at outreach events & tournaments) <br />
+        - Website (picture & link to sponsor’s website on our webpage) <br />
+        - Sponsorship post on our social media 
       </Text>
 
       <Text
@@ -92,7 +95,9 @@ export default function SponsorDonate() {
       </Text>
       <Text ta={isMobile ? "left" : "center"} w="80%" fz="h2">
         - Medium logo on team apparel <br />
-        - Medium logo on banner (displayed at outreach events & tournaments) <br />- Website (picture & link to sponsor’s website on our webpage)
+        - Medium logo on banner (displayed at outreach events & tournaments) <br />
+        - Website (picture & link to sponsor’s website on our webpage) <br />
+        - Sponsorship post on our social media 
       </Text>
 
       <Text
@@ -109,7 +114,9 @@ export default function SponsorDonate() {
       </Text>
       <Text ta={isMobile ? "left" : "center"} w="80%" fz="h2">
         - Small logo or business name on team apparel <br />
-        - Small logo or business name on banner (displayed at events & tournaments) <br />- Website (name of individual/business on our webpage)
+        - Small logo or business name on banner (displayed at events & tournaments) <br />
+        - Website (name of individual/business on our webpage) <br />
+        - Sponsorship post on our social media 
       </Text>
 
       <Text
@@ -125,7 +132,8 @@ export default function SponsorDonate() {
         Bronze sponsor - $50 to $149
       </Text>
       <Text ta={isMobile ? "left" : "center"} w="80%" fz="h2">
-        - Website (name of individual/business on our webpage)
+        - Website (name of individual/business on our webpage) <br />
+        - Sponsorship post on our social media 
       </Text>
 
       <Text m="lg" px={16} ff="Audiowide" fw={"bolder"} fz={isMobile ? 28 : 36} td="underline">
